@@ -1,1 +1,36 @@
 /* You can add global styles to this file, and also import other style files */
+
+html , 
+body {
+   margin :  0 ;
+   padding :  0 ;
+}
+
+button {
+   margin:  0 ;
+   padding :  0 ;
+   border :  0 ;
+   background: ninguno;
+   font-size : 100%;
+   vertical-align: línea base;
+   font-family: heredar;
+   font-weight: heredar;
+   color: heredar;
+   -webkit-appearance: ninguno;
+   appearance : ninguna;
+   -webkit-font-smoothing : suavizado;
+   -moz-osx-font-smoothing : escala de grises;
+}
+
+body {
+   font-family :  "Roboto" , sans-serif;
+   background :  #f5f5f5 ;
+   color: #111111;
+   -webkit-font-smoothing : suavizado;
+   -moz-osx-font-smoothing : escala de grises;
+   font-weight :300 ;
+}
+
+:focus {
+   outline :0 ;
+}
